@@ -1,0 +1,22 @@
+name: Content Scanner
+on:
+  schedule:
+    - cron: '0 * * * *'  # Every hour at minute 0
+  workflow_dispatch:  # Allow manual trigger
+
+jobs:
+  scan-content:
+    runs-on: ubuntu-latest
+    name: Scan Content for Removal
+    steps:
+      - name: Trigger Content Scan
+        run: |
+          echo "Starting content scan at $(date)"
+          curl -X POST \
+            -H "Authorization: Bearer ${{ secrets.SUPABASE_ANON_KEY }}" \
+            -H "Content-Type: application/json" \
+            -d '{"action": "scan_all"}' \
+            https://cbbbkbapvfpdlbnmiwue.supabase.co/functions/v1/content-scanner
+          echo "Content scan completed at $(date)"
+        env:
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}

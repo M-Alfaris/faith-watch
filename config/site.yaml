@@ -1,0 +1,339 @@
+# FaithWatch Website Configuration
+# This file contains all site-wide settings, metadata, and configuration options
+
+# Basic Site Information
+site:
+  name: "FaithWatch"
+  title: "FaithWatch - Fighting Islamophobia Together"
+  tagline: "Standing against anti-Muslim hate speech and discrimination"
+  description: "FaithWatch is a community-driven platform dedicated to identifying, reporting, and combating Islamophobic content across social media platforms. Join us in creating a safer online environment for Muslims worldwide."
+  url: "https://faithwatch.org"
+  logo: "/logo.svg"
+  favicon: "/favicon.ico"
+  version: "1.0.0"
+
+# Contact Information
+contact:
+  email: "admin@faithwatch.org"
+  support_email: "support@faithwatch.org"
+  admin_email: "admin@faithwatch.org"
+  twitter: "@FaithWatchOrg"
+  github: "https://github.com/faithwatch/faithwatch"
+
+# SEO and Meta Configuration
+seo:
+  # Meta tags
+  meta_title: "FaithWatch - Report Islamophobic Content | Fight Anti-Muslim Hate"
+  meta_description: "Report and combat Islamophobic content across social media. Join FaithWatch in creating a safer online environment for Muslims worldwide."
+  meta_keywords: "islamophobia, anti-muslim hate, social media reporting, hate speech, discrimination, muslim rights, online safety"
+  
+  # Open Graph tags
+  og_title: "FaithWatch - Fighting Islamophobia Together"
+  og_description: "Join our community in identifying and reporting Islamophobic content across social media platforms."
+  og_image: "/og-image.jpg"
+  og_type: "website"
+  og_site_name: "FaithWatch"
+  
+  # Twitter Card tags
+  twitter_card: "summary_large_image"
+  twitter_site: "@FaithWatchOrg"
+  twitter_creator: "@FaithWatchOrg"
+  twitter_title: "FaithWatch - Fighting Islamophobia Together"
+  twitter_description: "Report and combat Islamophobic content across social media platforms."
+  twitter_image: "/twitter-image.jpg"
+  
+  # Additional SEO
+  canonical_url: "https://faithwatch.org"
+  robots: "index, follow"
+  google_site_verification: ""
+  bing_site_verification: ""
+  
+  # Structured Data
+  structured_data:
+    organization:
+      name: "FaithWatch"
+      url: "https://faithwatch.org"
+      logo: "https://faithwatch.org/logo.svg"
+      description: "Community-driven platform fighting Islamophobia online"
+      founding_date: "2024"
+      contact_point:
+        contact_type: "Customer Service"
+        email: "support@faithwatch.org"
+      same_as:
+        - "https://twitter.com/FaithWatchOrg"
+        - "https://github.com/faithwatch/faithwatch"
+
+# Search Engine Indexing
+indexing:
+  # Allow indexing of specific pages
+  allow_indexing:
+    - "/"
+    - "/about"
+    - "/standards"
+    - "/donate"
+    - "/privacy"
+    - "/terms"
+  
+  # Disallow indexing of specific pages
+  disallow_indexing:
+    - "/admin"
+    - "/dashboard"
+    - "/login"
+    - "/signup"
+    - "/forgot-password"
+    - "/reset-password"
+    - "/profile"
+    - "/settings"
+    - "/api"
+    - "/submit"
+  
+  # Sitemap configuration
+  sitemap:
+    enabled: true
+    url: "https://faithwatch.org/sitemap.xml"
+    changefreq: "weekly"
+    priority: 0.8
+  
+  # Robots.txt configuration
+  robots_txt:
+    enabled: true
+    user_agents:
+      - "User-agent: *"
+      - "Allow: /"
+      - "Disallow: /admin"
+      - "Disallow: /dashboard"
+      - "Disallow: /api"
+      - "Disallow: /submit"
+      - "Sitemap: https://faithwatch.org/sitemap.xml"
+
+# Content and Features
+content:
+  # Supported platforms for reporting
+  supported_platforms:
+    - "Facebook"
+    - "Instagram"
+    - "X (Twitter)"
+    - "TikTok"
+    - "LinkedIn"
+    - "YouTube"
+    - "Reddit"
+    - "Other"
+  
+  # Content types
+  content_types:
+    - "Profile/Page"
+    - "Post"
+    - "Comment"
+    - "Video"
+    - "Image"
+    - "Story"
+    - "Reel"
+    - "Tweet"
+    - "Other"
+  
+  # Violation categories
+  violation_categories:
+    - "Religious Hate Speech"
+    - "Islamophobic Stereotypes"
+    - "Anti-Muslim Discrimination"
+    - "Violent Threats"
+    - "Misinformation about Islam"
+    - "Cultural Appropriation/Mockery"
+    - "Other"
+  
+  # Supported languages
+  supported_languages:
+    - "English"
+    - "Arabic"
+    - "Chinese (Mandarin)"
+    - "Spanish"
+    - "French"
+    - "German"
+    - "Malay"
+    - "Korean"
+    - "Japanese"
+    - "Hindi"
+    - "Urdu"
+    - "Turkish"
+    - "Indonesian"
+    - "Portuguese"
+    - "Russian"
+    - "Italian"
+    - "Dutch"
+
+# Security and Privacy
+security:
+  # Rate limiting
+  rate_limiting:
+    enabled: true
+    max_requests_per_minute: 10
+    max_requests_per_hour: 100
+    max_requests_per_day: 1000
+  
+  # Content scanning
+  content_scanning:
+    enabled: true
+    scan_interval_hours: 24
+    batch_size: 50
+    timeout_seconds: 10
+  
+  # Data retention
+  data_retention:
+    reports_retention_days: 365
+    logs_retention_days: 90
+    error_reports_retention_days: 30
+  
+  # Privacy settings
+  privacy:
+    collect_ip_addresses: true
+    anonymize_ip_addresses: true
+    cookie_consent_required: true
+    gdpr_compliant: true
+
+# Analytics and Monitoring
+analytics:
+  # Google Analytics
+  google_analytics:
+    enabled: false
+    tracking_id: ""
+    gtag_id: ""
+  
+  # Error monitoring
+  error_monitoring:
+    enabled: true
+    log_level: "error"
+    report_errors: true
+  
+  # Performance monitoring
+  performance_monitoring:
+    enabled: true
+    track_page_views: true
+    track_user_interactions: true
+
+# Payment and Donations
+payments:
+  # Stripe configuration
+  stripe:
+    enabled: true
+    public_key: "pk_test_..." # Will be overridden by environment variables
+    secret_key: "sk_test_..." # Will be overridden by environment variables
+    webhook_secret: "" # Will be overridden by environment variables
+  
+  # Donation amounts
+  donation_amounts:
+    - 5
+    - 10
+    - 25
+    - 50
+    - 100
+    - 250
+    - 500
+    - 1000
+  
+  # Currency
+  currency: "USD"
+  currency_symbol: "$"
+
+# Database Configuration
+database:
+  # Supabase configuration
+  supabase:
+    url: "https://cbbbkbapvfpdlbnmiwue.supabase.co"
+    anon_key: "" # Will be overridden by environment variables
+    service_role_key: "" # Will be overridden by environment variables
+  
+  # Connection settings
+  connection:
+    max_connections: 20
+    connection_timeout: 30000
+    query_timeout: 10000
+
+# Email Configuration
+email:
+  # SMTP settings
+  smtp:
+    host: "smtp.gmail.com"
+    port: 587
+    secure: false
+    auth:
+      user: "" # Will be overridden by environment variables
+      pass: "" # Will be overridden by environment variables
+  
+  # Email templates
+  templates:
+    welcome: "welcome.html"
+    password_reset: "password-reset.html"
+    report_confirmation: "report-confirmation.html"
+    admin_notification: "admin-notification.html"
+
+# Social Media Integration
+social_media:
+  # Platform configurations
+  platforms:
+    facebook:
+      enabled: true
+      app_id: "" # Will be overridden by environment variables
+      app_secret: "" # Will be overridden by environment variables
+    
+    twitter:
+      enabled: true
+      api_key: "" # Will be overridden by environment variables
+      api_secret: "" # Will be overridden by environment variables
+      bearer_token: "" # Will be overridden by environment variables
+    
+    instagram:
+      enabled: true
+      app_id: "" # Will be overridden by environment variables
+      app_secret: "" # Will be overridden by environment variables
+
+# Legal and Compliance
+legal:
+  # Terms of Service
+  terms_of_service:
+    version: "1.0"
+    last_updated: "2024-01-01"
+    url: "https://faithwatch.org/terms"
+  
+  # Privacy Policy
+  privacy_policy:
+    version: "1.0"
+    last_updated: "2024-01-01"
+    url: "https://faithwatch.org/privacy"
+  
+  # Cookie Policy
+  cookie_policy:
+    version: "1.0"
+    last_updated: "2024-01-01"
+    url: "https://faithwatch.org/cookies"
+  
+  # Compliance
+  compliance:
+    gdpr: true
+    ccpa: true
+    coppa: false
+
+# Development and Environment
+development:
+  # Environment settings
+  environment: "development" # development, staging, production
+  
+  # Debug settings
+  debug:
+    enabled: true
+    log_level: "debug"
+    show_errors: true
+  
+  # Feature flags
+  features:
+    content_scanning: true
+    real_time_notifications: true
+    advanced_analytics: false
+    beta_features: false
+
+# Maintenance Mode
+maintenance:
+  enabled: false
+  message: "We're currently performing scheduled maintenance. Please check back soon."
+  allowed_ips:
+    - "127.0.0.1"
+    - "::1"

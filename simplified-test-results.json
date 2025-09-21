@@ -1,0 +1,371 @@
+{
+  "passed": 52,
+  "failed": 0,
+  "total": 52,
+  "details": [
+    {
+      "name": "Config File Exists",
+      "status": "PASS",
+      "message": "site.yaml found",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.131Z"
+    },
+    {
+      "name": "YAML Syntax Valid",
+      "status": "PASS",
+      "message": "Configuration file is valid YAML",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.143Z"
+    },
+    {
+      "name": "Required Sections Present",
+      "status": "PASS",
+      "message": "All required configuration sections found",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.143Z"
+    },
+    {
+      "name": "Site Information Complete",
+      "status": "PASS",
+      "message": "Site: FaithWatch",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.143Z"
+    },
+    {
+      "name": "SEO Configuration Complete",
+      "status": "PASS",
+      "message": "SEO meta tags configured",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.143Z"
+    },
+    {
+      "name": "TypeScript File src/config/siteConfig.ts",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.143Z"
+    },
+    {
+      "name": "TypeScript File src/hooks/useSiteConfig.ts",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.144Z"
+    },
+    {
+      "name": "TypeScript File src/components/SEOHead.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.144Z"
+    },
+    {
+      "name": "TypeScript File src/components/MaintenanceMode.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.144Z"
+    },
+    {
+      "name": "TypeScript File src/utils/configUtils.ts",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.144Z"
+    },
+    {
+      "name": "TypeScript File src/utils/robotsTxtGenerator.ts",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.144Z"
+    },
+    {
+      "name": "TypeScript File src/utils/sitemapGenerator.ts",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.144Z"
+    },
+    {
+      "name": "TypeScript File src/pages/ConfigManagement.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.144Z"
+    },
+    {
+      "name": "TypeScript Config Files",
+      "status": "PASS",
+      "message": "All 8 TypeScript files exist",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.144Z"
+    },
+    {
+      "name": "Dist Directory",
+      "status": "PASS",
+      "message": "Build directory exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.144Z"
+    },
+    {
+      "name": "Index HTML",
+      "status": "PASS",
+      "message": "index.html exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.144Z"
+    },
+    {
+      "name": "Assets Directory",
+      "status": "PASS",
+      "message": "Assets directory exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.144Z"
+    },
+    {
+      "name": "JavaScript Bundle",
+      "status": "PASS",
+      "message": "Found 1 JS file(s)",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.144Z"
+    },
+    {
+      "name": "CSS Bundle",
+      "status": "PASS",
+      "message": "Found 1 CSS file(s)",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.144Z"
+    },
+    {
+      "name": "Dependency react",
+      "status": "PASS",
+      "message": "Installed",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.145Z"
+    },
+    {
+      "name": "Dependency react-dom",
+      "status": "PASS",
+      "message": "Installed",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.145Z"
+    },
+    {
+      "name": "Dependency react-router-dom",
+      "status": "PASS",
+      "message": "Installed",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.145Z"
+    },
+    {
+      "name": "Dependency js-yaml",
+      "status": "PASS",
+      "message": "Installed",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.145Z"
+    },
+    {
+      "name": "Dependency react-helmet-async",
+      "status": "PASS",
+      "message": "Installed",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.145Z"
+    },
+    {
+      "name": "Dependencies",
+      "status": "PASS",
+      "message": "All required dependencies installed",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.145Z"
+    },
+    {
+      "name": "Robots.txt",
+      "status": "PASS",
+      "message": "Valid robots.txt file",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.145Z"
+    },
+    {
+      "name": "Sitemap.xml",
+      "status": "PASS",
+      "message": "Valid sitemap.xml file",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.145Z"
+    },
+    {
+      "name": "Auth File src/contexts/AuthContext.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.145Z"
+    },
+    {
+      "name": "Auth File src/components/ProtectedRoute.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.145Z"
+    },
+    {
+      "name": "Auth File src/components/UserMenu.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.145Z"
+    },
+    {
+      "name": "Auth File src/pages/Login.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.145Z"
+    },
+    {
+      "name": "Auth File src/pages/Signup.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.146Z"
+    },
+    {
+      "name": "Auth File src/pages/ForgotPassword.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.146Z"
+    },
+    {
+      "name": "Auth File src/pages/ResetPassword.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.146Z"
+    },
+    {
+      "name": "Authentication Files",
+      "status": "PASS",
+      "message": "All authentication files exist",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.146Z"
+    },
+    {
+      "name": "Scanner File src/lib/contentScanner.ts",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.146Z"
+    },
+    {
+      "name": "Scanner File supabase/functions/content-scanner/index.ts",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.147Z"
+    },
+    {
+      "name": "Scanner File src/components/admin/ContentScannerAdmin.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.147Z"
+    },
+    {
+      "name": "Content Scanner Files",
+      "status": "PASS",
+      "message": "All scanner files exist",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.147Z"
+    },
+    {
+      "name": "Rate Limit File src/utils/rateLimiter.ts",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.147Z"
+    },
+    {
+      "name": "Rate Limit File src/utils/errorMonitor.ts",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.147Z"
+    },
+    {
+      "name": "Rate Limiting Files",
+      "status": "PASS",
+      "message": "All rate limiting files exist",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.147Z"
+    },
+    {
+      "name": "Donation File src/pages/DonationPage.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.147Z"
+    },
+    {
+      "name": "Donation File src/utils/stripe.ts",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.147Z"
+    },
+    {
+      "name": "Donation System Files",
+      "status": "PASS",
+      "message": "All donation files exist",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.147Z"
+    },
+    {
+      "name": "App File src/App.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.147Z"
+    },
+    {
+      "name": "App File src/components/Layout.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.147Z"
+    },
+    {
+      "name": "App File src/pages/Index.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.147Z"
+    },
+    {
+      "name": "App File src/pages/Submit.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.147Z"
+    },
+    {
+      "name": "App File src/pages/PublicDashboard.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.147Z"
+    },
+    {
+      "name": "App File src/pages/OurStandardsPage.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.147Z"
+    },
+    {
+      "name": "App Structure Files",
+      "status": "PASS",
+      "message": "All main app files exist",
+      "details": {},
+      "timestamp": "2025-09-21T09:53:41.147Z"
+    }
+  ]
+}

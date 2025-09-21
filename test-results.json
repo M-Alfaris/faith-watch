@@ -1,0 +1,315 @@
+{
+  "passed": 33,
+  "failed": 11,
+  "total": 44,
+  "details": [
+    {
+      "name": "Config File Exists",
+      "status": "PASS",
+      "message": "site.yaml found",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:17.118Z"
+    },
+    {
+      "name": "YAML Syntax Valid",
+      "status": "PASS",
+      "message": "Configuration file is valid YAML",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:17.127Z"
+    },
+    {
+      "name": "Required Sections Present",
+      "status": "PASS",
+      "message": "All required configuration sections found",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:17.127Z"
+    },
+    {
+      "name": "Site Information Complete",
+      "status": "PASS",
+      "message": "Site: FaithWatch",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:17.127Z"
+    },
+    {
+      "name": "SEO Configuration Complete",
+      "status": "PASS",
+      "message": "SEO meta tags configured",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:17.127Z"
+    },
+    {
+      "name": "TypeScript Config Files",
+      "status": "PASS",
+      "message": "All 8 TypeScript files exist",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:17.127Z"
+    },
+    {
+      "name": "Database Connection",
+      "status": "FAIL",
+      "message": "Connection error: Invalid API key",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:17.537Z"
+    },
+    {
+      "name": "Table reported_content",
+      "status": "FAIL",
+      "message": "Error: Invalid API key",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:17.759Z"
+    },
+    {
+      "name": "Table activity_logs",
+      "status": "FAIL",
+      "message": "Error: Invalid API key",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:17.839Z"
+    },
+    {
+      "name": "Table error_reports",
+      "status": "FAIL",
+      "message": "Error: Invalid API key",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:17.917Z"
+    },
+    {
+      "name": "Required Tables",
+      "status": "FAIL",
+      "message": "Only 0/3 tables exist",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:17.917Z"
+    },
+    {
+      "name": "RLS Policies",
+      "status": "FAIL",
+      "message": "Error checking policies: Invalid API key",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:18.263Z"
+    },
+    {
+      "name": "Scanner File src/lib/contentScanner.ts",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:18.263Z"
+    },
+    {
+      "name": "Scanner File supabase/functions/content-scanner/index.ts",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:18.263Z"
+    },
+    {
+      "name": "Scanner File src/components/admin/ContentScannerAdmin.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:18.263Z"
+    },
+    {
+      "name": "Facebook Content Detection",
+      "status": "PASS",
+      "message": "Correctly detected unavailable content",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:18.846Z"
+    },
+    {
+      "name": "Content Scanner Edge Function",
+      "status": "FAIL",
+      "message": "Error: Edge Function returned a non-2xx status code",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.030Z"
+    },
+    {
+      "name": "Build File dist/index.html",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Build File dist/assets/index.js",
+      "status": "FAIL",
+      "message": "File not found",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Build File dist/assets/index.css",
+      "status": "FAIL",
+      "message": "File not found",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Frontend Build Complete",
+      "status": "FAIL",
+      "message": "Only 1/3 build files exist",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Dependency react",
+      "status": "PASS",
+      "message": "Installed",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Dependency react-dom",
+      "status": "PASS",
+      "message": "Installed",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Dependency react-router-dom",
+      "status": "PASS",
+      "message": "Installed",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Dependency js-yaml",
+      "status": "PASS",
+      "message": "Installed",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Dependency react-helmet-async",
+      "status": "PASS",
+      "message": "Installed",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Dependencies",
+      "status": "PASS",
+      "message": "All required dependencies installed",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Robots.txt",
+      "status": "PASS",
+      "message": "Valid robots.txt file",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Sitemap.xml",
+      "status": "PASS",
+      "message": "Valid sitemap.xml file",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Auth File src/contexts/AuthContext.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Auth File src/components/ProtectedRoute.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Auth File src/components/UserMenu.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Auth File src/pages/Login.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Auth File src/pages/Signup.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Auth File src/pages/ForgotPassword.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Auth File src/pages/ResetPassword.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Authentication Files",
+      "status": "PASS",
+      "message": "All authentication files exist",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Supabase Auth Config",
+      "status": "FAIL",
+      "message": "Auth error: Auth session missing!",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Rate Limit File src/utils/rateLimiter.ts",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Rate Limit File src/utils/errorMonitor.ts",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Rate Limiting Files",
+      "status": "PASS",
+      "message": "All rate limiting files exist",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Donation File src/pages/DonationPage.tsx",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Donation File src/utils/stripe.ts",
+      "status": "PASS",
+      "message": "File exists",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    },
+    {
+      "name": "Donation System Files",
+      "status": "PASS",
+      "message": "All donation files exist",
+      "details": {},
+      "timestamp": "2025-09-21T09:50:19.031Z"
+    }
+  ]
+}
